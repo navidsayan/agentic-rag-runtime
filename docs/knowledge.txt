@@ -1,0 +1,11 @@
+AI Runtime focuses on efficient edge inference.
+
+GenAI systems use LLMs to generate contextual responses.
+
+RAG (Retrieval Augmented Generation) improves factual accuracy by retrieving external knowledge.
+
+Agentic systems break tasks into steps and use tools.
+
+C++ is used in production inference engines for performance-critical AI workloads.
+
+CI/CD pipelines ensure reproducible builds and deployments across environments.
